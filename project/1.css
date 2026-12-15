@@ -1,0 +1,694 @@
+body{
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+.comp1003.p1bg .pibghd {
+    background-color: white;
+    padding: 15px 0;
+}
+.sh1{
+    color:red;
+    flex:auto;
+    text-align:center;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap:20px;
+    justify-content: center;
+}
+main img{
+    display:block;
+    width:300px;
+    height: auto;
+    margin:20px auto;
+}
+footer{
+    text-align: center;
+}
+/*  zelda*/
+.zelda {
+    background-color:cornsilk;
+    display: flex;
+    gap:20px;
+    padding:20px;
+    border:10px double ;
+    border-color:tomato;
+    min-height:150px ;
+    margin: 30px auto;
+    width: 900px;
+}
+.zelda .wenzi{
+    /* padding-left:15px; */
+    justify-content: center;
+    padding-top:5px;
+    font-family:"Edu VIC WA NT Hand", cursive;
+}
+.zelda .biaoti {
+    background-color: rgb(255, 254, 220);
+    display: block;          
+    width: fit-content;      
+    margin: 0 auto;          
+    padding: 4px 10px;       
+}
+.zelda a{
+    text-decoration: none;
+}
+.mario a{
+    text-decoration: none;
+}
+.contra a{
+    text-decoration: none;
+}
+.mario{
+  background-color:cornsilk;
+    display: flex;
+    gap:20px;
+    padding:20px;
+    border:10px double ;
+    border-color:tomato;
+    min-height:150px ;
+    margin: 30px auto;
+    width: 900px;
+}
+.mario .wenzi{
+    justify-content: center;
+    padding-top:5px;
+    font-family:"Edu VIC WA NT Hand", cursive;
+}
+.mario .biaoti{
+    background-color: rgb(255, 254, 220);
+    display: block;          
+    width: fit-content;      
+    margin: 0 auto;          
+    padding: 4px 10px;       
+}
+.contra{
+    background-color:cornsilk;
+    display: flex;
+    gap:20px;
+    padding:20px;
+    border:10px double ;
+    border-color:tomato;
+    min-height:150px ;
+    margin: 30px auto;
+    width: 900px;
+}
+.contra .wenzi{
+    /* padding-left:15px; */
+    justify-content: center;
+    padding-top:5px;
+    font-family:"Edu VIC WA NT Hand", cursive;
+}
+.contra .biaoti{
+        background-color: rgb(255, 254, 220);
+    display: block;          
+    width: fit-content;      
+    margin: 0 auto;          
+    padding: 4px 10px;       
+}
+/* zelda head img */
+.zp1{
+    border: solid 5px green;
+    border-radius: 10px; 
+
+}
+.zp1 .zpimg{
+    width:850px;
+    padding:20px ;
+    }
+.zp1 .zjieshao{
+        margin:0 30px;
+}
+.zp1 .zphd{
+    display: flex;
+    margin:0 30px;   
+    font-family:Hibur Mono;
+    font-style: italic;
+}
+.zp1 .zline{
+    font-family: "Bitcount Grid Double", system-ui;
+     margin:0 30px; 
+}
+.comp1003.p1bg{
+    background-color: #f5f0e1;
+}
+ .zm{
+    background-color: #F2E8D5;
+    margin: 30px 80px auto 80px;
+ }
+ /* content */
+.zp2 {
+    background-color: #f5f0e1;
+    color:black;
+    padding: 20px 15px;
+    margin: 20px 30px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+.zp2 h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+.zp2 article {
+    width: 33.33%;
+    min-width: 0;
+}
+.zp2 img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin: 0 0 10px 0;
+}
+.zp2 h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+.comp1003.p1bg .jieshao{
+    display: flex;
+    background-color: #f5f0e1;
+    justify-content: space-between;
+    padding: 10px 15px;
+    margin-top: 0 ;
+    border-radius: 12px;
+    margin: 0 30px;
+    font-size:25px;
+}
+.zp1 .price{
+    margin:0 30px;
+}
+/* table */
+.zthd{
+    background-color: #5b5b10;
+    color: #ffffff;
+    text-align: left;
+  padding: 10px 15px;
+  font-weight: bold;
+}
+.zt {
+    width: 100%;
+    border-collapse: collapse; 
+    margin: 20px  0 0 0;
+    background-color: #ffffff;
+    color: #333333;
+}
+.zthd th {
+    background-color: #5b5b10; 
+    text-align: left;
+    padding: 12px 15px;
+}
+.zthd1 {
+    width: 20%;
+    text-align: center;
+}
+.zthd2 {
+    width: 45%;
+}
+.zthd3 {
+    width: 35%;
+}
+.zt tbody td {
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0; 
+    vertical-align: top; 
+}
+.char-td {
+    text-align: center;
+}
+.char-td img {
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+    border: 1px solid #cccccc;
+    margin-bottom: 6px;
+}
+.char-td span {
+    font-size: 12px;
+    color: #666666;
+}
+/* mario */
+/* mario headimg */
+.comp1003.p2bg .pibghd {
+    background-color: white;
+    padding: 15px 0;
+}
+.mp1{
+    border: solid 5px black;
+    border-radius: 10px; 
+}
+.mp1 .mmimg{
+    width:850px;
+    padding:20px ;
+    }
+.mp1 .mjieshao{
+        margin:0 30px;
+}
+.mp1 .mphd{
+    display: flex;
+    margin:0 30px;   
+    font-family:Hibur Mono;
+    font-style: italic;
+}
+.mp1 .mline{
+    font-family: "Bitcount Grid Double", system-ui;
+     margin:0 30px; 
+}
+.comp1003.p2bg{
+    background-color: #AFA7F5;
+        border-radius: 20px;
+}
+ .mm{
+    background-color: #d0def0;
+    margin: 30px 80px auto 80px;
+    border-radius: 20px;
+ }
+ /* mario content */
+ .mp2 {
+    background-color: #f5f0e1;
+    color:black;
+    padding: 20px 15px;
+    margin: 20px 30px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+.mp2 h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+.mp2 article {
+    width: 33.33%;
+    min-width: 0;
+}
+.mp2 img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin: 0 0 10px 0;
+}
+.mp2 h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+.mp1 .zline {
+    font-family: "Bitcount Grid Double", system-ui;
+     margin:0 30px; 
+}
+.comp1003.p2bg .jieshao{
+    display: flex;
+    background-color: #AFA7F5;
+    justify-content: space-between;
+    padding: 10px 15px;
+    margin-top: 0 ;
+    border-radius: 12px;
+    margin: 0 30px;
+    font-size:25px;
+}
+ .mp1 .price{
+    margin:0 30px;
+}
+/* table */
+.mthd{
+    background-color: #364d77;
+    color: #ffffff;
+    text-align: left;
+  padding: 10px 15px;
+  font-weight: bold;
+}
+.mt {
+    width: 100%;
+    border-collapse: collapse; 
+    margin: 20px  0 0 0;
+    background-color: #ffffff;
+    color: #333333;
+}
+.mthd th {
+    background-color: #364d77; 
+    text-align: left;
+    padding: 12px 15px;
+}
+.mthd1 {
+    width: 20%;
+    text-align: center;
+}
+.mthd2 {
+    width: 45%;
+}
+.mthd3 {
+    width: 35%;
+}
+.mt tbody td {
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0; 
+    vertical-align: top; 
+}
+.char-td {
+    text-align: center;
+}
+.char-td img {
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+    border: 1px solid #cccccc;
+    margin-bottom: 6px;
+}
+.char-td span {
+    font-size: 12px;
+    color: #666666;
+}
+/* contra */
+.comp1003.p3bg .pibghd {
+    background-color: white;
+    padding: 15px 0;
+}
+.cp1{
+    border: solid 5px black;
+    border-radius: 10px; 
+}
+.cp1 .cpimg{
+    width:850px;
+    padding:20px ;
+    }
+.cp1 .cjieshao{
+        margin:0 30px;
+}
+.cp1 .cphd{
+    display: flex;
+    margin:0 30px;   
+    font-family:Hibur Mono;
+    font-style: italic;
+}
+.cp1 .cpimg{
+    font-family: "Bitcount Grid Double", system-ui;
+     margin:0 30px; 
+}
+.comp1003.p3bg{
+    background-color: #b1d3af;
+        border-radius: 20px;
+}
+ .cm{
+    background-color: #94a393;
+    margin: 30px 80px auto 80px;
+    border-radius: 20px;
+ }
+ .cp1 .cline{
+    font-family: "Bitcount Grid Double", system-ui;
+     margin:0 30px; 
+}
+ /* contra content */
+  .cp2 {
+    background-color: #5d8c5b;
+    color:black;
+    padding: 20px 15px;
+    margin: 20px 30px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+.cp2 h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+.cp2 article {
+    width: 33.33%;
+    min-width: 0;
+}
+.cp2 img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin: 0 0 10px 0;
+}
+.cp2 h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+.cp1 .zline {
+    font-family: "Bitcount Grid Double", system-ui;
+     margin:0 30px; 
+}
+.comp1003.p3bg .jieshao{
+    display: flex;
+    background-color: #9ccb9c;
+    justify-content: space-between;
+    padding: 10px 15px;
+    margin-top: 0 ;
+    border-radius: 12px;
+    margin: 0 30px;
+    font-size:25px;
+}
+ .cp1 .price{
+    margin:0 30px;
+}
+/* table */
+.cthd{
+    background-color: #364d77;
+    color: #ffffff;
+    text-align: left;
+    padding: 10px 15px;
+    font-weight: bold;
+}
+.ct {
+    width: 100%;
+    border-collapse: collapse; 
+    margin: 20px  0 0 0;
+    background-color: #ffffff;
+    color: #333333;
+}
+.cthd th {
+    background-color: #384737; 
+    text-align: left;
+    padding: 12px 15px;
+    margin-left: 30px;    
+}
+.cthd1 {
+    width: 20%;
+    text-align: left;
+    padding-left: 35px;
+}
+.cthd2 {
+    width: 30%;
+}
+.cthd3 {
+    width: 35%;
+}
+.ct tbody td {
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0; 
+    vertical-align: top; 
+}
+.char-td {
+    text-align: center;
+}
+.char-td img {
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+    border: 1px solid #cccccc;
+    margin-bottom: 6px;
+}
+.char-td span {
+    font-size: 12px;
+    color: #666666;
+}
+/* contact info */
+/* Contact Page Styles */
+.ctm {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: cornsilk;
+    border: 8px double tomato;
+}
+.ci {
+    margin-bottom: 30px;
+}
+.ctm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.ctm input{
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.ctm select{
+     padding: 10px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.ctm textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin:20px 0 0 0;
+}
+.cf button {
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: tomato;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.cf {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.cf button:hover {
+    background-color: darkred;
+}
+/* main info */
+/* video */
+
+.hero{
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+}
+.video{
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+}
+.kadai{
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+}
+.whynes {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+}
+.hero {
+    background-color: cornsilk;
+    border: 10px double tomato;
+    border-radius: 12px;
+}
+.herotitle {
+    font-family: "Bitcount Grid Double", system-ui;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+/* kadai part */
+.kcard
+ {
+    width: 30%;
+    background-color: #f5f0e1;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #e0d5b8;
+}
+.whycard {
+    width: 30%;
+    background-color: #f5f0e1;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #e0d5b8;
+}
+.kcard img {
+    width: 180px;
+    height: 180px;
+    border-radius: 10px;
+}
+.kcard a {
+    color: tomato;
+    font-weight: bold;
+    text-decoration: none;
+}
+.kadai-grid{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+.whygrid {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+/* Story Section */
+.abouthero{
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+}
+.aboutprocess{
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+}
+.abouthero {
+    background-color: cornsilk;
+    border: 10px double tomato;
+    border-radius: 12px;
+}
+.abouthero img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin: 20px auto;
+}
+.processcard {
+    width: 30%;
+    background-color: #f5f0e1;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #e0d5b8;
+}
+.processgrid {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+}
+/* shop */
+.cartbox {
+    max-width: 900px;
+    margin: 30px auto;          
+    padding: 20px;
+    background-color: cornsilk; 
+    border: 10px double tomato; 
+    text-align: center;         
+}
+
+.cartbox button {
+    background-color: tomato;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

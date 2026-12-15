@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head  class="comp1003">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+    <meta name="description" content="Selling NES consoles and cartridges.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Hibur+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./1.css">
+    <title>NES STORE</title>
+</head>
+<body class="comp1003">
+    <header></header>
+    <main class="ctm">
+        <!-- company contact information section -->
+        <section class="ci">
+            <h2>Contact us(*ˊ˘ˋ*)</h2>
+            <p>Have questions about our classic NES consoles or game cartridges?<br> Reach out to our team anytime</p>
+            <p><strong>Email:</strong> support@nesretrostore.com</p>
+            <p><strong>Phone:</strong> (705) ***-0193</p>
+            <p><strong>Address:</strong> 1985 Nintendo Way, Barrie, ON, Canada</p>
+            <p><strong>Business Hours:</strong> Monday – sunday, 8:00 AM – 6:00 PM</p>
+        </section>
+        <!-- contact form section -->
+        <section class="contact form section">
+            <h2>Send Us a Message</h2>
+            <form class="cf" onsubmit="alert('Thank you! Your message has been sent.'); return false;">
+                <label for="name">Full name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                <label for="email">Email address:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                <label for="subject">Topic:</label>
+                <select id="subject" name="subject">
+                    <option value="order">Order inquiry</option>
+                    <option value="product">Cartridge / Console question</option>
+                    <option value="other">General Feedback</option>
+                </select>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" placeholder="Write your message here..." ></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <script src="./js/nav.js"></script>
+</body>
+</html>
+
+
+
+
+
